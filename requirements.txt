@@ -1,0 +1,8 @@
+# Core: trained-CNN path + Streamlit UI
+# Pins are loosened so wheels resolve on recent Python (incl. 3.13).
+# tensorflow_datasets is intentionally NOT used (it breaks with protobuf >= 6.30).
+tensorflow>=2.18
+streamlit>=1.35
+pillow>=10.3
+numpy>=1.26
+certifi>=2024.2.2

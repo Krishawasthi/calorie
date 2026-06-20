@@ -1,0 +1,3 @@
+# Optional extras for the instant "Quick demo" (pretrained) backend
+transformers==4.41.0
+torch==2.3.0
